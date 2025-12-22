@@ -22,7 +22,7 @@ export default function Navigation() {
           >
             <Scissors className="w-8 h-8 text-amber-500" />
             <span className="text-2xl font-bold tracking-tight">
-              The Sharp Cut
+              The Gents Barbershop
             </span>
           </div>
 

@@ -4,11 +4,11 @@ const galleryImages = [
     caption: "Classic Fade",
   },
   {
-    url: "https://images.pexels.com/photos/1570808/pexels-photo-1570808.jpeg?auto=compress&cs=tinysrgb&w=800",
+    url: "https://images.pexels.com/photos/897270/pexels-photo-897270.jpeg?auto=compress&cs=tinysrgb&w=800",
     caption: "Textured Crop",
   },
   {
-    url: "https://images.pexels.com/photos/1570809/pexels-photo-1570809.jpeg?auto=compress&cs=tinysrgb&w=800",
+    url: "https://images.pexels.com/photos/1813947/pexels-photo-1813947.jpeg?auto=compress&cs=tinysrgb&w=800",
     caption: "Beard Styling",
   },
   {
